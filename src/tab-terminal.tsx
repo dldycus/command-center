@@ -67,7 +67,7 @@ function diagnoseLoadFailure(): string {
     "Most common cause: ABI mismatch — the prebuilt node-pty binary doesn't match Obsidian's Electron version.",
     "",
     "Rebuild against Obsidian's Electron (run in the plugin directory):",
-    `  cd ~/Desktop/second-brain/.obsidian/plugins/command-center`,
+    `  cd /path/to/your/vault/.obsidian/plugins/command-center`,
     `  npx electron-rebuild -v ${electron || "<electron-version>"} -m . -w node-pty`,
     "",
     "If that doesn't work, the spawn-helper might lack +x. Run:",
