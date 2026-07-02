@@ -533,7 +533,7 @@ export function CommandCenterApp({ bridge }: { bridge: Bridge }) {
 
   // Drag-and-drop bridge: refs for hit-testing + the swap callbacks.
   const seatRef = React.useRef<HTMLDivElement | null>(null);
-  const trunkRef = React.useRef<HTMLDivElement | null>(null);
+  const trunkRef = React.useRef<HTMLElement | null>(null);
   const { drag: ballDrag, startDrag: startBallDrag, hoverTarget } = useBallDrag({
     seatRef,
     trunkRef,

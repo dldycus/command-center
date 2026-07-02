@@ -21,7 +21,7 @@ export function TrunkStrip({
   onPromote: (id: string) => void;
   onAdd: (title: string) => void;
   onRemove: (id: string) => void;
-  trunkRef?: React.RefObject<HTMLDivElement | null>;
+  trunkRef?: React.RefObject<HTMLElement | null>;
   isDropTarget?: boolean;
   onPointerDownBall?: (args: { id: string; label: string; title: string }, e: React.PointerEvent) => void;
   draggingId?: string;

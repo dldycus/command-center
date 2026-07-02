@@ -31601,7 +31601,7 @@ function Hourglass({
           /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("defs", { children: [
             /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("filter", { id: id("grain"), x: "0%", y: "0%", width: "100%", height: "100%", children: [
               /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("feTurbulence", { type: "fractalNoise", baseFrequency: "3.2", numOctaves: 2, seed: 7, stitchTiles: "stitch" }),
-              /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("feColorMatrix", { values: "0 0 0 0 0.18\n                                   0 0 0 0 0.12\n                                   0 0 0 0 0.06\n                                   0 0 0 0.55 0" }),
+              /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("feColorMatrix", { values: "0 0 0 0 0.18\r\n                                   0 0 0 0 0.12\r\n                                   0 0 0 0 0.06\r\n                                   0 0 0 0.55 0" }),
               /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("feComposite", { in2: "SourceGraphic", operator: "in" })
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("linearGradient", { id: id("sand"), x1: "0", y1: "0", x2: "0", y2: "1", children: [
@@ -31793,7 +31793,7 @@ function FrontSeat({
       /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
         "path",
         {
-          d: "\n            M 96 12\n            Q 70 12 64 30\n            L 50 70\n            Q 42 100 50 140\n            L 60 168\n            Q 64 178 78 178\n            L 138 178\n            Q 152 178 152 168\n            L 152 158\n            Q 138 152 130 144\n            L 124 130\n            Q 120 100 124 70\n            L 120 38\n            Q 116 18 100 14\n            Q 98 12 96 12 Z\n          ",
+          d: "\r\n            M 96 12\r\n            Q 70 12 64 30\r\n            L 50 70\r\n            Q 42 100 50 140\r\n            L 60 168\r\n            Q 64 178 78 178\r\n            L 138 178\r\n            Q 152 178 152 168\r\n            L 152 158\r\n            Q 138 152 130 144\r\n            L 124 130\r\n            Q 120 100 124 70\r\n            L 120 38\r\n            Q 116 18 100 14\r\n            Q 98 12 96 12 Z\r\n          ",
           fill: "url(#cc-seat-back-fill)",
           stroke: "rgba(255,255,255,0.78)",
           strokeWidth: "2",
@@ -31803,7 +31803,7 @@ function FrontSeat({
       /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
         "path",
         {
-          d: "\n            M 96 24\n            Q 80 24 76 38\n            L 68 70\n            Q 62 100 68 138\n            L 74 162\n            Q 78 168 88 168\n            L 132 168\n            Q 138 168 136 160\n            L 130 144\n            Q 116 100 116 70\n            L 110 42\n            Q 106 28 96 24 Z\n          ",
+          d: "\r\n            M 96 24\r\n            Q 80 24 76 38\r\n            L 68 70\r\n            Q 62 100 68 138\r\n            L 74 162\r\n            Q 78 168 88 168\r\n            L 132 168\r\n            Q 138 168 136 160\r\n            L 130 144\r\n            Q 116 100 116 70\r\n            L 110 42\r\n            Q 106 28 96 24 Z\r\n          ",
           fill: "url(#cc-seat-inset)"
         }
       ),
@@ -31859,7 +31859,7 @@ function FrontSeat({
       /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
         "path",
         {
-          d: "\n            M 56 172\n            L 152 172\n            Q 162 172 162 184\n            L 162 198\n            Q 160 206 150 206\n            L 58 206\n            Q 48 206 46 198\n            L 46 184\n            Q 46 172 56 172 Z\n          ",
+          d: "\r\n            M 56 172\r\n            L 152 172\r\n            Q 162 172 162 184\r\n            L 162 198\r\n            Q 160 206 150 206\r\n            L 58 206\r\n            Q 48 206 46 198\r\n            L 46 184\r\n            Q 46 172 56 172 Z\r\n          ",
           fill: "url(#cc-seat-cushion-fill)",
           stroke: "rgba(255,255,255,0.78)",
           strokeWidth: "2",
@@ -31869,7 +31869,7 @@ function FrontSeat({
       /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
         "path",
         {
-          d: "\n            M 70 180\n            L 138 180\n            Q 144 180 144 188\n            L 144 196\n            Q 144 200 138 200\n            L 70 200\n            Q 64 200 64 196\n            L 64 188\n            Q 64 180 70 180 Z\n          ",
+          d: "\r\n            M 70 180\r\n            L 138 180\r\n            Q 144 180 144 188\r\n            L 144 196\r\n            Q 144 200 138 200\r\n            L 70 200\r\n            Q 64 200 64 196\r\n            L 64 188\r\n            Q 64 180 70 180 Z\r\n          ",
           fill: "url(#cc-seat-inset)"
         }
       ),

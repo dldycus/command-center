@@ -345,7 +345,7 @@ export type BallDragState = {
 
 export function useBallDrag(opts: {
   seatRef: React.RefObject<HTMLDivElement | null>;
-  trunkRef: React.RefObject<HTMLDivElement | null>;
+  trunkRef: React.RefObject<HTMLElement | null>;
   onDropOnSeat: (sourceId: string) => void;
   onDropOnTrunk: (sourceId: string) => void;
 }) {
@@ -416,7 +416,7 @@ export function TrunkCompartment({
 }: {
   children: React.ReactNode;
   count: number;
-  trunkRef?: React.RefObject<HTMLDivElement | null>;
+  trunkRef?: React.RefObject<HTMLElement | null>;
   isDropTarget?: boolean;
   onClose?: () => void;
 }) {
